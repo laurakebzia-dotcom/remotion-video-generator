@@ -1,6 +1,6 @@
 import React from "react";
-import {Composition, registerRoot} from "remotion";
-import {MainVideo, calculateVideoMetadata} from "./video";
+import { Composition, registerRoot } from "remotion";
+import { MainVideo, calculateVideoMetadata } from "./video";
 
 const Root = () => (
   <Composition
@@ -11,9 +11,9 @@ const Root = () => (
     width={1080}
     height={1920}
     defaultProps={{
-      title: "IDE CERITA HARI INI",
-      subtitle: "Buat video menarik langsung dari GitHub Actions.",
-      accent: "#8B5CF6",
+      title: "KOTORAN YANG MENYALA",
+      subtitle: "Kisah biodigester desa.",
+      accent: "#2FAF9A",
       durationSeconds: 30
     }}
     calculateMetadata={calculateVideoMetadata}

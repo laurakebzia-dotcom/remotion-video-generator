@@ -54,6 +54,21 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Install narration voice
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng
+
+      - name: Generate narration
+        run: |
+          mkdir -p public
+          espeak-ng \
+            -v id \
+            -s 178 \
+            -p 52 \
+            -f narration.txt \
+            -w public/narration.wav
+
       - name: Create video props
         run: |
           node -e "const fs=require('fs'); const p={title:process.env.TITLE,subtitle:process.env.SUBTITLE,accent:process.env.ACCENT,durationSeconds:Number(process.env.DURATION)}; fs.writeFileSync('input-props.json', JSON.stringify(p));"

@@ -18,7 +18,7 @@ Proyek ini membuat video MP4 menggunakan Remotion dan GitHub Actions. Kamu dapat
 6. Unggah seluruh isi ZIP ini setelah diekstrak. Pastikan folder `.github/workflows` ikut terunggah.
 7. Tekan **Commit changes**.
 
-> Jika browser HP tidak menampilkan folder tersembunyi `.github`, gunakan tampilan Desktop site di menu browser. Workflow harus berada tepat di `.github/workflows/render-video.yml`.
+> Jika browser HP tidak menampilkan folder tersembunyi `.github`, gunakan tampilan Desktop site di menu browser. Workflow harus berada tepat di `.github/workflows/main.yml`.
 
 ## Cara render
 1. Buka tab **Actions** di repository.

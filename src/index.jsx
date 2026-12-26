@@ -6,8 +6,8 @@ const Root = () => (
   <Composition
     id="MainVideo"
     component={MainVideo}
-    durationInFrames={900}
-    fps={30}
+    durationInFrames={1800}
+    fps={60}
     width={1080}
     height={1920}
     defaultProps={{

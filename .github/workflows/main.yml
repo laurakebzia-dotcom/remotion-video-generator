@@ -1,1 +1,75 @@
 
+name: Render Remotion Video
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Judul utama video"
+        required: true
+        type: string
+        default: "IDE CERITA HARI INI"
+      subtitle:
+        description: "Teks pendukung"
+        required: true
+        type: string
+        default: "Buat video menarik langsung dari GitHub Actions."
+      accent:
+        description: "Warna aksen HEX, contoh #8B5CF6"
+        required: true
+        type: string
+        default: "#8B5CF6"
+      durationSeconds:
+        description: "Durasi video (10–60 detik)"
+        required: true
+        type: choice
+        options:
+          - "15"
+          - "30"
+          - "45"
+          - "60"
+        default: "30"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: remotion-render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Create video props
+        run: |
+          node -e "const fs=require('fs'); const p={title:process.env.TITLE,subtitle:process.env.SUBTITLE,accent:process.env.ACCENT,durationSeconds:Number(process.env.DURATION)}; fs.writeFileSync('input-props.json', JSON.stringify(p));"
+        env:
+          TITLE: ${{ inputs.title }}
+          SUBTITLE: ${{ inputs.subtitle }}
+          ACCENT: ${{ inputs.accent }}
+          DURATION: ${{ inputs.durationSeconds }}
+
+      - name: Render MP4
+        run: npx remotion render src/index.jsx MainVideo out/video.mp4 --props=./input-props.json --codec=h264
+
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: remotion-video-${{ github.run_number }}
+          path: out/video.mp4
+          if-no-files-found: error
+          retention-days: 7

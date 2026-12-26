@@ -6,7 +6,9 @@
   "scripts": {
     "studio": "remotion studio src/index.jsx",
     "render": "remotion render src/index.jsx MainVideo out/video.mp4 --codec=h264 --pixel-format=yuv420p",
-    "render:sample": "remotion render src/index.jsx MainVideo out/video.mp4 --codec=h264 --pixel-format=yuv420p --props=input-props.json"
+    "render:sample": "remotion render src/index.jsx MainVideo out/video.mp4 --codec=h264 --pixel-format=yuv420p --props=input-props.json",
+    "worker:studio": "remotion studio src/worker/index.jsx",
+    "worker:render": "remotion render src/worker/index.jsx WorkerShort out/worker-short.mp4 --codec=h264 --pixel-format=yuv420p"
   },
   "dependencies": {
     "@remotion/cli": "4.0.551",

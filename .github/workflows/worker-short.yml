@@ -1,0 +1,35 @@
+name: Render Silent Indonesian Worker Short
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Render silent 9:16 video
+        run: npm run worker:render
+
+      - name: Upload MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: worker-short-silent-${{ github.run_number }}
+          path: out/worker-short.mp4
+          if-no-files-found: error
+          retention-days: 7

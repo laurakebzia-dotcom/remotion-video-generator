@@ -20,7 +20,7 @@ jobs:
       - name: Install FFmpeg and audio tools
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg espeak-ng libegl1 libgl1-mesa-glx libglib2.0-0 libxkbcommon0
+          sudo apt-get install -y -qq ffmpeg espeak-ng libegl1 libgl1 libglx-mesa0 libglib2.0-0 libxkbcommon0
 
       - name: Install ReachMora dependencies
         run: |

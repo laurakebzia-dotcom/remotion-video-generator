@@ -1,0 +1,20 @@
+{
+  "title": "The Methane Tank That Saved Dinner",
+  "mood": "dramatic",
+  "cast": {
+    "maya": {"skin":"tan","outfit":"tshirt","color":"#24A68A","hair":"bun","hair_col":"#202025"},
+    "chief": {"skin":"tan","outfit":"suit","color":"#E4A934","hair":"bald","moustache":true},
+    "rex": {"skin":"brown","outfit":"hoodie","color":"#E06B45","hair":"curly","hair_col":"#251D18"}
+  },
+  "shots": [
+    {"kind":"walk","s":[0],"set":"street","time":"day","tag":"A VILLAGE SQUARE","chars":[{"id":"maya","emotion":"confident","pose":"push","face":0.7,"walk":[280,1320],"beats":[{"at":"3","pose":"point","emotion":"excited"},{"at":"40","pose":"celebrate","emotion":"happy"}]}],"labels":[{"text":"3 TANKS","at":"3","color":"lime","x":1410,"y":260},{"text":"40 HOMES","at":"40","color":"cream","x":1320,"y":430}],"props":[{"icon":"house","x":1470,"y":820,"s":0.8},{"icon":"house","x":1700,"y":820,"s":0.8}]},
+    {"kind":"wide","s":[1],"set":"street","time":"day","chars":[{"id":"maya","x":760,"s":0.9,"emotion":"confident","pose":"push","face":0.8},{"id":"rex","x":1250,"s":0.9,"emotion":"angry","pose":"pockets","face":-0.8}],"labels":[{"text":"30 DINNERS","at":"30","color":"lime","x":1320,"y":260}],"props":[{"icon":"shopping","text":"FIREWOOD","top":"FUEL","x":1540,"y":790,"s":0.7}]},
+    {"kind":"closeup","s":[2],"who":"chief","side":"left","set":"street","time":"day","emotion":"smug","pose":"point","beat":[{"at":"forty","emotion":"happy","pose":"celebrate"}],"bubble":{"who":"chief","text":"Three tanks cannot feed forty pots!","at":"Three","thought":false},"labels":[{"text":"THREE TANKS?","at":"Three","color":"lime","x":1250,"y":350}]},
+    {"kind":"closeup","s":[3],"who":"rex","side":"right","set":"street","time":"day","emotion":"smug","bubble":{"who":"rex","text":"That is hot air!","at":"That","thought":true},"labels":[{"text":"HOT AIR","at":"hot","color":"red","x":1250,"y":350}]},
+    {"kind":"table","s":[4],"hand":"maya","items":[{"type":"cash","text":"2 SACKS + 200 LITRES","at":"2"},{"type":"letter","title":"TANK ONE","text":"MANURE · WATER","ring_at":"200"}],"labels":[{"text":"2 SACKS","at":"2","color":"lime","x":1450,"y":300},{"text":"200 LITRES","at":"200","color":"cream","x":1450,"y":480}],"stamp":{"text":"MIX","at":"pours","x":1320,"y":700,"color":"red"}},
+    {"kind":"icon","s":[5],"icons":[{"name":"shopping","text":"FIREWOOD","top":"SOLD OUT","at":"sell","s":0.9}],"stamp":{"text":"NO FUEL","at":"sell","x":1450,"y":300,"color":"red"},"labels":[{"text":"1 METHANE BUBBLE","at":"methane","color":"lime","x":1320,"y":760}]},
+    {"kind":"counter","s":[6],"value":{"from":0,"to":6,"suffix":" P.M.","at":"6","short":false},"caption":"FLOODWATER CUTS THE WOOD ROAD","icon":"warning","compare":{"text":"DEALERS LOSE THEIR CARTS","at":"dealers","icon":"shopping"},"stamp":{"text":"ROAD CUT","at":"floodwaters","x":1320,"y":280,"color":"red"}},
+    {"kind":"wide","s":[7],"set":"office","time":"day","chars":[{"id":"maya","x":520,"s":0.95,"emotion":"confident","pose":"explain","face":0.7},{"id":"chief","x":1100,"s":0.9,"emotion":"shocked","pose":"facepalm","face":-0.7}],"labels":[{"text":"MICROBES","at":"microbes","color":"lime","x":700,"y":240},{"text":"METHANE = BLUE FLAME","at":"methane","color":"cream","x":1120,"y":420}],"props":[{"icon":"bulb","x":1600,"y":800,"s":0.7}]},
+    {"kind":"wide","s":[8],"set":"street","time":"day","chars":[{"id":"maya","x":820,"s":0.9,"emotion":"happy","pose":"celebrate","face":0.6},{"id":"chief","x":1260,"s":0.9,"emotion":"embarrassed","pose":"shrug","face":-0.6},{"id":"rex","x":1500,"s":0.9,"emotion":"embarrassed","pose":"facepalm","face":-0.7}],"labels":[{"text":"40 BLUE FLAMES","at":"40","color":"lime","x":1380,"y":300}],"props":[{"icon":"house","x":420,"y":850,"s":0.7},{"icon":"house","x":620,"y":850,"s":0.7},{"icon":"house","x":1050,"y":850,"s":0.7}],"polaroid":{"at":"families","who":"maya","caption":"FUEL FROM WASTE"}}
+  ]
+}

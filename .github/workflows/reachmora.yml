@@ -1,0 +1,41 @@
+name: Render ReachMora 2D Story
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install FFmpeg and audio tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng
+
+      - name: Install ReachMora dependencies
+        run: |
+          cd reachmora-engine
+          bash scripts/setup.sh
+
+      - name: Render animated story
+        working-directory: reachmora-engine
+        run: |
+          python3 -m engine all ../reachmora-project
+
+      - name: Upload ReachMora video
+        uses: actions/upload-artifact@v4
+        with:
+          name: reachmora-biodigester-${{ github.run_number }}
+          path: reachmora-project/out/*.mp4
+          if-no-files-found: error
+          retention-days: 7

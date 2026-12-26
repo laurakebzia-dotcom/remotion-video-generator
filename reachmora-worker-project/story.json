@@ -1,0 +1,27 @@
+{
+  "title": "Karyawan Tidak Lagi Dalam Gelap",
+  "mood": "tense",
+  "cast": {
+    "raka": {"skin":"tan","outfit":"tshirt","color":"#2AA78F","hair":"short","hair_col":"#211C18"},
+    "bos": {"skin":"tan","outfit":"suit","color":"#B68A33","tie":"#C23C37","hair":"slick","hair_col":"#2B2621","moustache":true},
+    "rekan": {"skin":"brown","outfit":"hoodie","color":"#4D79A9","hair":"curly","hair_col":"#241C18"}
+  },
+  "shots": [
+    {"kind":"walk","s":[0],"set":"street","time":"dusk","tag":"PAGI DI TOKO","chars":[{"id":"raka","emotion":"tired","pose":"walk","walk":[220,1400]}],"labels":[{"text":"12 PESANAN","at":"12","color":"lime","x":1450,"y":260}]},
+    {"kind":"counter","s":[1],"value":{"from":0,"to":20000,"prefix":"Rp ","at":"20","short":false},"caption":"UNTUNG SETIAP PESANAN","icon":"shopping","sfx":[{"name":"ding","at":"20"}]},
+    {"kind":"versus","s":[2],"left":{"who":"raka","title":"KERJA KERAS","emotion":"tired","at":"upah"},"right":{"who":"bos","title":"5% UPAH","emotion":"smug","at":"lima"},"colors":["#BFD9F2","#F0C4A7"]},
+    {"kind":"wide","s":[3],"set":"office","time":"day","chars":[{"id":"bos","x":1180,"emotion":"greedy","pose":"celebrate","face":-0.7},{"id":"raka","x":520,"emotion":"nervous","pose":"present","face":0.7}],"labels":[{"text":"OMZET Rp10 JT","at":"sepuluh","color":"gold","x":1300,"y":250}]},
+    {"kind":"closeup","s":[4],"who":"raka","side":"left","set":"street","time":"dusk","emotion":"worried","pose":"stress","labels":[{"text":"SEPATU TIPIS","at":"sepatu","color":"red","x":1250,"y":360}]},
+    {"kind":"table","s":[5],"hand":"raka","items":[{"type":"receipt","text":"WAKTU KERJA","rows":[["Mulai","08.00"],["Selesai","20.00"]],"total":"12 JAM","stamp":{"text":"LAMA","at":"delapan","x":1300,"y":650}}],"labels":[{"text":"Pukul 20.00","at":"delapan","color":"cream","x":1320,"y":300}]},
+    {"kind":"counter","s":[6],"value":{"from":0,"to":14,"suffix":" PESANAN","at":"Empat belas","short":false},"caption":"DALAM 10 JAM","icon":"shopping","sfx":[{"name":"ding","at":"Empat belas"}]},
+    {"kind":"counter","s":[7],"value":{"from":0,"to":1000,"prefix":"Rp ","at":"seribu","short":false},"caption":"UPAH PER PESANAN","icon":"coins","compare":{"text":"BUKAN Rp20.000","at":"seribu","icon":"shopping"}},
+    {"kind":"counter","s":[8],"value":{"from":0,"to":14000,"prefix":"Rp ","at":"Empat belas","short":false},"caption":"TOTAL UPAH","icon":"coins","compare":{"text":"14 × Rp1.000","at":"pesanan","icon":"coins"}},
+    {"kind":"counter","s":[9],"value":{"from":0,"to":270000,"prefix":"Rp ","at":"dua","short":false},"caption":"SISA UNTUK TOKO","icon":"moneybag","stamp":{"text":"DISIMPAN BOS","at":"milik","x":1320,"y":300,"color":"red"}},
+    {"kind":"wide","s":[10],"set":"office","time":"night","chars":[{"id":"raka","x":520,"emotion":"worried","pose":"explain","face":0.7},{"id":"rekan","x":930,"emotion":"thinking","pose":"think","face":-0.7},{"id":"bos","x":1450,"emotion":"smug","pose":"arms_crossed","face":-0.8}],"lower_third":{"name":"RAKA","sub":"KARYAWAN","at":"Raka"}},
+    {"kind":"table","s":[11],"hand":"rekan","items":[{"type":"letter","title":"CATATAN MINGGUAN","text":"WAKTU · PESANAN · ONGKOS","ring_at":"daftar"},{"type":"receipt","at":"ongkos","text":"HITUNG NYATA","rows":[["Pesanan","14"],["Upah","Rp14.000"]]}],"labels":[{"text":"BUKTI BERSAMA","at":"daftar","color":"lime","x":1300,"y":300}]},
+    {"kind":"crowd","s":[12],"count":18,"emotion":"confident","highlight":"raka","set":"office","labels":[{"text":"CATATAN TERBUKA","at":"terbuka","color":"lime","x":1320,"y":260}]},
+    {"kind":"closeup","s":[13],"who":"bos","side":"right","set":"office","time":"day","emotion":"nervous","pose":"present","labels":[{"text":"Rp5.000 / PESANAN","at":"lima","color":"gold","x":1000,"y":350}]},
+    {"kind":"versus","s":[14],"left":{"who":"raka","title":"GAJI NAIK","emotion":"happy","at":"naik"},"right":{"who":"rekan","title":"DIAWASI BERSAMA","emotion":"confident","at":"diawasi"},"colors":["#BFD9F2","#D5E8CA"],"stamp":{"text":"TRANSPARAN","at":"daftar","x":1320,"y":280,"color":"red"}},
+    {"kind":"wide","s":[15],"set":"street","time":"dusk","chars":[{"id":"raka","x":610,"emotion":"confident","pose":"celebrate","face":0.6},{"id":"rekan","x":930,"emotion":"happy","pose":"pockets","face":-0.5},{"id":"bos","x":1450,"emotion":"worried","pose":"shrug","face":-0.8}],"labels":[{"text":"TIDAK LAGI GELAP","at":"gelap","color":"lime","x":1320,"y":300}],"polaroid":{"at":"gelap","who":"raka","caption":"ANGKA ADALAH KEKUATAN."}}
+  ]
+}

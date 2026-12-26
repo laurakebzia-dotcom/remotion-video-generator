@@ -1,0 +1,22 @@
+name: Download Silent Worker ReachMora Short
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Upload finished MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: worker-reachmora-silent-9x16
+          path: reachmora-worker-project/worker-silent-9x16.mp4
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,16 @@
+{
+  "name": "remotion-github-actions-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render customizable Remotion videos using GitHub Actions",
+  "scripts": {
+    "studio": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx MainVideo out/video.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.551",
+    "remotion": "4.0.551",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
